@@ -170,7 +170,7 @@ Hemos usado asistentes de IA durante el hackathon. Lo detallamos para que quede 
 - **Código:** escritura o reescritura de buena parte de los notebooks. Entre ellos, las referencias clásicas, la selección de la cadena de qubits, el notebook solo cuántico, la referencia exacta de fermiones libres para 25, 50 y 100 qubits, y el notebook del semáforo. También la corrección de errores en los notebooks del equipo.
 - **Análisis y redacción:** interpretación de los resultados de hardware, textos de análisis de los notebooks, documentos de resultados y este README.
 
-**Claude Fable (Anthropic), en un proyecto de Claude con la bibliografía del equipo** (Nielsen y Chuang, Wilde, Hayashi y el artículo de Dalla Torre y Roses). Sesiones de `[NOMBRE]`, del 17 al 29 de noviembre:
+**Claude Fable (Anthropic), en un proyecto de Claude con la bibliografía del equipo** (Nielsen y Chuang, Wilde, Hayashi y el artículo de Dalla Torre y Roses). Sesiones del equipo, del 17 al 29 de noviembre:
 
 - **Preparación.** Documento explicativo del experimento de utilidad de IBM para físicos sin formación en hardware, y revisión de los trabajos que derivan de él (simulaciones clásicas con redes tensoriales y propagación de Pauli). Ahí se detectó que el PDF con el que trabajábamos no es el artículo de IBM (Kim et al.) sino el comentario de Dalla Torre y Roses.
 - **Planificación.** Plan de trabajo del equipo en PDF a partir del tutorial de IBM, y guía para crear y guardar las credenciales.
